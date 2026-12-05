@@ -8,7 +8,7 @@ An educational Jupyter notebook for exploring and preprocessing the Kaggle Strok
 - CSV file: `healthcare-dataset-stroke-data.csv`
 - The dataset contains 5,110 records and 12 columns. The Kaggle page notes that the dataset is for educational purposes.
 
-The notebook loads the CSV from the current directory. The repository's `archive (3).zip` contains the CSV; extract it into the repository root, or download the CSV from Kaggle and place it next to `Stroke_Assignment.ipynb`.
+The notebook loads the CSV from the current directory and does not download it automatically. The repository includes a compressed data archive containing the CSV; extract `healthcare-dataset-stroke-data.csv` into the repository root, or download it from Kaggle and place it next to `Stroke_Assignment.ipynb`.
 
 ## Notebook workflow
 
@@ -20,7 +20,7 @@ The notebook loads the CSV from the current directory. The repository's `archive
 
 ## Run the notebook
 
-1. Extract `healthcare-dataset-stroke-data.csv` from `archive (3).zip`, or download it from the Kaggle page above and place it in this repository's root directory.
+1. Extract `healthcare-dataset-stroke-data.csv` from the repository's compressed archive, or download it from the Kaggle page above and place it in the repository root.
 2. Install the notebook dependencies:
 
    ```bash
